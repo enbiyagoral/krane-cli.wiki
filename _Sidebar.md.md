@@ -5,7 +5,6 @@
 - Commands
   - [[Global (Root) Flags]]
   - [[List]]
-    - [[List — Output Formats]]
     - [[List — Filters]]
     - [[List — Namespace Filters]]
     - [[List — Show Sources]]
