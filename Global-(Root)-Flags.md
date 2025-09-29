@@ -1,5 +1,3 @@
-# Global (Root) Flags
-
 In the Krane CLI tool, all commands (`list` and `push`) share some common flags. These flags can be used with every command and determine how the command will operate.
 
 ## Namespace Flags
