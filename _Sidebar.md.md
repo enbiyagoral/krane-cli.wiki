@@ -1,7 +1,5 @@
 - [[Overview]]
-- [[Installation]]
-- [[Usage]]
-
+- [[Installation & Usage]]
 - Commands
   - [[Global (Root) Flags]]
   - [[List]]
