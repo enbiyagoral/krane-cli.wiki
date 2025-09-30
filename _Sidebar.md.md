@@ -6,6 +6,6 @@
     - [[Filters]]
     - [[Show Sources]]
   - [[Push]]
-    - [[Push — Core Flags]]
+    - [[Core Flags]]
     - [[Push Filters]]
     - [[Concurrency]]
