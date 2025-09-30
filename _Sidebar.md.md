@@ -4,7 +4,7 @@
   - [[Global (Root) Flags]]
   - [[List]]
     - [[Filters]]
-    - [[List — Show Sources]]
+    - [[Show Sources]]
   - [[Push]]
     - [[Push — Core Flags]]
     - [[Push — Filters]]
