@@ -29,6 +29,6 @@ krane push -A -c 5
 6. Process images concurrently with a worker pool
 
 See also:
-- [[Push — Core Flags]]
-- [[Push — Filters]]
-- [[Push — Concurrency]]
+- [[Core Flags]]
+- [[Filters]]
+- [[Concurrency]]
