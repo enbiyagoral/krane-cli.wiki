@@ -30,5 +30,5 @@ krane push -A -c 5
 
 See also:
 - [[Core Flags]]
-- [[Filters]]
+- [[Push Filters]]
 - [[Concurrency]]
