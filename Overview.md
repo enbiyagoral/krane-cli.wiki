@@ -36,6 +36,6 @@ See the dedicated pages for details:
   - [[Filters]]
   - [[Show Sources]]
 - [[Push]]
-  - [[Push — Core Flags]]
+  - [[Core Flags]]
   - [[Push — Filters]]
-  - [[Push — Concurrency]]
+  - [[Concurrency]]
