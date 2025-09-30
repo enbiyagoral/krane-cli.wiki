@@ -7,5 +7,5 @@
     - [[Show Sources]]
   - [[Push]]
     - [[Push — Core Flags]]
-    - [[Filters]]
+    - [[Push Filters]]
     - [[Concurrency]]
