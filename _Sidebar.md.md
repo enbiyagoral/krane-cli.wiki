@@ -3,7 +3,7 @@
 - Commands
   - [[Global (Root) Flags]]
   - [[List]]
-    - [[List — Filters]]
+    - [[Filters]]
     - [[List — Show Sources]]
   - [[Push]]
     - [[Push — Core Flags]]
