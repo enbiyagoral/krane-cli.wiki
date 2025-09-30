@@ -6,7 +6,6 @@
   - [[Global (Root) Flags]]
   - [[List]]
     - [[List — Filters]]
-    - [[List — Namespace Filters]]
     - [[List — Show Sources]]
   - [[Push]]
     - [[Push — Core Flags]]
