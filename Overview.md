@@ -37,5 +37,5 @@ See the dedicated pages for details:
   - [[Show Sources]]
 - [[Push]]
   - [[Core Flags]]
-  - [[Push — Filters]]
+  - [[Push Filters]]
   - [[Concurrency]]
